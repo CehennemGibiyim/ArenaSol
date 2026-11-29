@@ -1,5 +1,20 @@
 {
-  "generatedAt": "2026-11-29T07:38:23.512Z",
-  "count": 0,
-  "chests": []
+  "generatedAt": "2026-11-29T16:32:49.226Z",
+  "count": 1,
+  "chests": [
+    {
+      "envelopeId": "7713632070337497895",
+      "username": "szwagierkaqueen",
+      "roomId": "7713609881344871201",
+      "nickname": "🔱SZWAGIERKA93🔱",
+      "coins": 272,
+      "slots": 194,
+      "ratio": 1.4,
+      "opensAt": "2026-11-29T16:32:36.000Z",
+      "detectedAt": "2026-11-29T16:32:06.732Z",
+      "skinId": 100,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@szwagierkaqueen/live"
+    }
+  ]
 }
