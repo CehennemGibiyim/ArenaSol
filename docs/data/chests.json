@@ -1,20 +1,5 @@
 {
-  "generatedAt": "2026-12-02T00:53:56.236Z",
-  "count": 1,
-  "chests": [
-    {
-      "envelopeId": "7714503498259516182",
-      "username": "mascarpone777",
-      "roomId": "7714420748982438678",
-      "nickname": "🧸🦋✩𝚂𝚙𝚎𝚌𝚒𝚊𝚕𝚒𝚊𝚒✩🍒💋",
-      "coins": 180,
-      "slots": 128,
-      "ratio": 1.41,
-      "opensAt": "2026-12-02T00:54:17.000Z",
-      "detectedAt": "2026-12-02T00:53:48.311Z",
-      "skinId": 100,
-      "source": "actions-collector",
-      "url": "https://www.tiktok.com/@mascarpone777/live"
-    }
-  ]
+  "generatedAt": "2026-12-02T22:26:34.161Z",
+  "count": 0,
+  "chests": []
 }
