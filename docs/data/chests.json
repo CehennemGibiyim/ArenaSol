@@ -1,5 +1,34 @@
 {
-  "generatedAt": "2026-12-18T11:12:50.735Z",
-  "count": 0,
-  "chests": []
+  "generatedAt": "2026-12-18T16:50:25.010Z",
+  "count": 2,
+  "chests": [
+    {
+      "envelopeId": "7720631377926163230",
+      "username": "jourdanblue",
+      "roomId": "7720596181193181982",
+      "nickname": "jourblue",
+      "coins": 50,
+      "slots": 50,
+      "ratio": 1,
+      "opensAt": "2026-12-18T16:54:16.000Z",
+      "detectedAt": "2026-12-18T16:50:17.754Z",
+      "skinId": 0,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@jourdanblue/live"
+    },
+    {
+      "envelopeId": "7720635057249471262",
+      "username": "jourdanblue",
+      "roomId": "7720596181193181982",
+      "nickname": "jourblue",
+      "coins": 5,
+      "slots": 5,
+      "ratio": 1,
+      "opensAt": "2026-12-18T16:54:44.000Z",
+      "detectedAt": "2026-12-18T16:49:45.296Z",
+      "skinId": 0,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@jourdanblue/live"
+    }
+  ]
 }
