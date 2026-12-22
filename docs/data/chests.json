@@ -1,5 +1,48 @@
 {
-  "generatedAt": "2026-12-22T09:58:27.702Z",
-  "count": 0,
-  "chests": []
+  "generatedAt": "2026-12-22T17:30:38.990Z",
+  "count": 3,
+  "chests": [
+    {
+      "envelopeId": "7722182053521853204",
+      "username": "koo_tala",
+      "roomId": "7722167833915820806",
+      "nickname": "Koo Tala",
+      "coins": 875,
+      "slots": 500,
+      "ratio": 1.75,
+      "opensAt": "2026-12-22T17:30:51.000Z",
+      "detectedAt": "2026-12-22T17:30:22.241Z",
+      "skinId": 100,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@koo_tala/live"
+    },
+    {
+      "envelopeId": "7722182073124932358",
+      "username": "ntina.sl",
+      "roomId": "7722176240442690337",
+      "nickname": "🌿🐰𝗡𝗧𝗜𝗡𝗔🐰🌿",
+      "coins": 84,
+      "slots": 60,
+      "ratio": 1.4,
+      "opensAt": "2026-12-22T17:30:55.000Z",
+      "detectedAt": "2026-12-22T17:30:26.988Z",
+      "skinId": 100,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@ntina.sl/live"
+    },
+    {
+      "envelopeId": "7722182103508519702",
+      "username": "zaj4ik.santux",
+      "roomId": "7722158915702344470",
+      "nickname": "❤️🖤❤️ Z.A.J.4.I.X)❤️🖤❤️",
+      "coins": 9,
+      "slots": 7,
+      "ratio": 1.29,
+      "opensAt": "2026-12-22T17:31:03.000Z",
+      "detectedAt": "2026-12-22T17:30:34.444Z",
+      "skinId": 100,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@zaj4ik.santux/live"
+    }
+  ]
 }
