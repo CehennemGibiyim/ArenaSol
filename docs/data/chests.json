@@ -1,20 +1,5 @@
 {
-  "generatedAt": "2026-12-29T04:54:54.024Z",
-  "count": 1,
-  "chests": [
-    {
-      "envelopeId": "7724584812723374887",
-      "username": "leonviolino",
-      "roomId": "7724573889786809127",
-      "nickname": "🇧🇷🎻 Alan Felippi",
-      "coins": 68,
-      "slots": 49,
-      "ratio": 1.39,
-      "opensAt": "2026-12-29T04:55:05.000Z",
-      "detectedAt": "2026-12-29T04:54:36.160Z",
-      "skinId": 100,
-      "source": "actions-collector",
-      "url": "https://www.tiktok.com/@leonviolino/live"
-    }
-  ]
+  "generatedAt": "2026-12-29T13:21:18.016Z",
+  "count": 0,
+  "chests": []
 }
