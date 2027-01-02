@@ -1,5 +1,76 @@
 {
-  "generatedAt": "2027-01-01T20:36:11.777Z",
-  "count": 0,
-  "chests": []
+  "generatedAt": "2027-01-02T01:41:27.495Z",
+  "count": 5,
+  "chests": [
+    {
+      "envelopeId": "7725982898465442573",
+      "username": "aust_digg222",
+      "roomId": "7726008909982419726",
+      "nickname": "🔥💜⚡️ⓋⓄⓁⓉⒶⒼⒺ ⚡️🖤🔥",
+      "coins": 100,
+      "slots": 50,
+      "ratio": 2,
+      "opensAt": "2027-01-02T01:44:06.000Z",
+      "detectedAt": "2027-01-02T01:41:08.059Z",
+      "skinId": 0,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@aust_digg222/live"
+    },
+    {
+      "envelopeId": "7725998638891207438",
+      "username": "aust_digg222",
+      "roomId": "7726008909982419726",
+      "nickname": "🔥💜⚡️ⓋⓄⓁⓉⒶⒼⒺ ⚡️🖤🔥",
+      "coins": 100,
+      "slots": 50,
+      "ratio": 2,
+      "opensAt": "2027-01-02T01:44:08.000Z",
+      "detectedAt": "2027-01-02T01:41:08.808Z",
+      "skinId": 0,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@aust_digg222/live"
+    },
+    {
+      "envelopeId": "7725979457454230285",
+      "username": "aust_digg222",
+      "roomId": "7726008909982419726",
+      "nickname": "🔥💜⚡️ⓋⓄⓁⓉⒶⒼⒺ ⚡️🖤🔥",
+      "coins": 100,
+      "slots": 50,
+      "ratio": 2,
+      "opensAt": "2027-01-02T01:44:10.000Z",
+      "detectedAt": "2027-01-02T01:41:11.363Z",
+      "skinId": 0,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@aust_digg222/live"
+    },
+    {
+      "envelopeId": "7725989138675354382",
+      "username": "aust_digg222",
+      "roomId": "7726008909982419726",
+      "nickname": "🔥💜⚡️ⓋⓄⓁⓉⒶⒼⒺ ⚡️🖤🔥",
+      "coins": 100,
+      "slots": 50,
+      "ratio": 2,
+      "opensAt": "2027-01-02T01:44:13.000Z",
+      "detectedAt": "2027-01-02T01:41:14.715Z",
+      "skinId": 0,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@aust_digg222/live"
+    },
+    {
+      "envelopeId": "7725980843680303902",
+      "username": "aust_digg222",
+      "roomId": "7726008909982419726",
+      "nickname": "🔥💜⚡️ⓋⓄⓁⓉⒶⒼⒺ ⚡️🖤🔥",
+      "coins": 100,
+      "slots": 50,
+      "ratio": 2,
+      "opensAt": "2027-01-02T01:44:19.000Z",
+      "detectedAt": "2027-01-02T01:41:20.467Z",
+      "skinId": 0,
+      "source": "actions-collector",
+      "url": "https://www.tiktok.com/@aust_digg222/live"
+    }
+  ]
 }

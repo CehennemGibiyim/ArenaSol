@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2027-01-01T20:36:11.777Z",
+  "generatedAt": "2027-01-02T01:41:27.495Z",
   "ok": true,
-  "durationMs": 87267,
+  "durationMs": 86867,
   "nextRunInSeconds": 300,
-  "candidates": 762,
-  "checked": 746,
+  "candidates": 765,
+  "checked": 754,
   "deferred": 0,
   "liveRooms": 163,
-  "activeChests": 0,
+  "activeChests": 5,
   "autoJoin": true,
   "source": "watchlist+public-sample",
   "note": "GitHub Actions taraması — kullanıcı paneli kapalı olsa da çalışır."
